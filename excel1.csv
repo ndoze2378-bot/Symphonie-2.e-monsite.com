@@ -1,0 +1,69 @@
+Python 3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)] on win32
+"Enter ""help"" below or click ""Help"" above for more information."
+">>> ""import excel as pd"""
+'import excel as pd'
+">>> ""etape1:extract"""
+'etape1:extract'
+">>> ""def extract(filepath):"""
+'def extract(filepath):'
+">>> ""print(extract chargement en cours...)"""
+'print(extract chargement en cours...)'
+">>> ""df=pd.read_csv(filepath(len df))"""
+'df=pd.read_csv(filepath(len df))'
+">>> ""print(f'(len(df)))lignes chargées"""
+print(f'(len(df)))lignes chargées
+">>> ""print(df.shape)"""
+'print(df.shape)'
+">>> ""return df"""
+'return df'
+">>> ""extract(etl_demo_data.csv)"""
+'extract(etl_demo_data.csv)'
+>>> 
+">>> ""def transofrm(df):"""
+'def transofrm(df):'
+">>> ""1 centrer la ligne principale"""
+'1 centrer la ligne principale'
+">>> ""df=pd.drop_centrer(subset=(name)).copy()"""
+'df=pd.drop_centrer(subset=(name)).copy()'
+">>> ""1.1 centrer les colonnes secondaires"""
+'1.1 centrer les colonnes secondaires'
+">>> ""df=dp.drop_centrer(subsets=(names)).copy()"""
+'df=dp.drop_centrer(subsets=(names)).copy()'
+">>> ""2 valeur mancante"""
+'2 valeur mancante'
+">>> ""delete 2 valeur mancante"""
+'delete 2 valeur mancante'
+">>> ""2 valeur mancante"""
+'2 valeur mancante'
+"df(prix total)=df(prix total).filna(7,5*10^6)
+SyntaxError: unterminated string literal (detected at line 1)
+df(prix total)=df(prix total).filna(7,5*10^6)"""
+'df(prix total)=df(prix total).filna(7,5*10^6)'
+df(prix total)=df(prix total).filna(20*10^6)
+'df(prix total)=df(prix total).filna(20*10^6)'
+df(prix total)=df(prix total).filna(7,5*10^6)
+'df(prix total)=df(prix total).filna(7,5*10^6)'
+return df
+'return df'
+transofrm(extract(etl_demo_data.csv))
+'transofrm(extract(etl_demo_data.csv))'
+def load(df,output_path):
+'def load(df,output_path):'
+print(chargement en cours...)
+'print(chargement en cours...)'
+def.to_csv(outpath_path,index=false)
+'def.to_csv(outpath_path,index=false)'
+print(chargement terminé)
+'print(chargement terminé)'
+if_name_==_main_:
+'if_name_==_main_:'
+def_ext=extract(etl_demo_data.csv)
+'def_ext=extract(etl_demo_data.csv)'
+def_tra=transofrm(de_ext)
+'def_tra=transofrm(de_ext)'
+load(df_tra,nouveau_df.csv)
+'load(df_tra,nouveau_df.csv)'
+n_df=pd.read_csv(nouveau_df.csv)
+'n_df=pd.read_csv(nouveau_df.csv)'
+n_df.head()
+'n_df.head()'
